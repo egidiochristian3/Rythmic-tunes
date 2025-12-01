@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Sake Bomb",
+    "artist": "Tab, Jade Gritty, Aurc",
+    "genre": "Amapiano",
+    "filename": "Tab_-_Sake_Bomb_(feat._Jade_Gritty_&_Aurc).mp3",
+    "album": "Single",
+    "src": "/uploads/Tab_-_Sake_Bomb_(feat._Jade_Gritty_&_Aurc).mp3"
+  },
+  {
+    "id": 2,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "genre": "Pop",
+    "filename": "The Weeknd - Blinding Lights (Lyrics) [XwxLwG2_Sxk].mp3",
+    "album": "After Hours",
+    "src": "/uploads/The Weeknd - Blinding Lights (Lyrics) [XwxLwG2_Sxk].mp3"
+  },
+  {
+    "id": 3,
+    "title": "Tshwala Bam Remix",
+    "artist": "TitoM, Yuppe, Burna Boy",
+    "genre": "Amapiano",
+    "filename": "TitoM, Yuppe and Burna Boy - Tshwala Bam Remix [Ft. S.N.E] (Official Audio) [jesU1ZaYIog].mp3",
+    "album": "Remix Collection",
+    "src": "/uploads/TitoM, Yuppe and Burna Boy - Tshwala Bam Remix [Ft. S.N.E] (Official Audio) [jesU1ZaYIog].mp3"
+  },
+  {
+    "id": 4,
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "genre": "Bollywood",
+    "filename": "Tum Hi Ho (Lyrics)_Arijit Singh_Aashiqui 2_@tseries [10iV-krF-6g].mp3",
+    "album": "Aashiqui 2",
+    "src": "/uploads/Tum Hi Ho (Lyrics)_Arijit Singh_Aashiqui 2_@tseries [10iV-krF-6g].mp3"
+  },
+  {
+    "id": 5,
+    "title": "Mnike",
+    "artist": "Tyler ICU, Tumelo.za",
+    "genre": "Amapiano",
+    "filename": "Tyler ICU & Tumelo.za - Mnike (Lyrics) Ft Dj Maphorisa, Nandipha808, Ceeka RSA [uU__HEmrWp4].mp3",
+    "album": "Amapiano Hits",
+    "src": "/uploads/Tyler ICU & Tumelo.za - Mnike (Lyrics) Ft Dj Maphorisa, Nandipha808, Ceeka RSA [uU__HEmrWp4].mp3"
+  },
+  {
+    "id": 6,
+    "title": "Essence",
+    "artist": "Wizkid ft. Tems",
+    "genre": "Afrobeats",
+    "filename": "Wizkid - Essence (Audio) ft. Tems [m77FDcKg96Q].mp3",
+    "album": "Made in Lagos",
+    "src": "/uploads/Wizkid - Essence (Audio) ft. Tems [m77FDcKg96Q].mp3"
+  },
+  {
+    "id": 7,
+    "title": "Kabira",
+    "artist": "Rekha Bharadwaj, Tochi Raina",
+    "genre": "Bollywood",
+    "filename": "_Kabira Full Lyrics Song_ Yeh Jawaani Hai Deewani_ Ranbir Kapoor, Deepika Padukone [7jZwAl0ArQw].mp3",
+    "album": "Yeh Jawaani Hai Deewani",
+    "src": "/uploads/_Kabira Full Lyrics Song_ Yeh Jawaani Hai Deewani_ Ranbir Kapoor, Deepika Padukone [7jZwAl0ArQw].mp3"
+  },
+  {
+    "id": 8,
+    "title": "Last Last",
+    "artist": "Burna Boy",
+    "genre": "Afrobeats",
+    "filename": "Burna Boy - Last Last [eWD4715QJ0I].mp3",
+    "album": "Love, Damini",
+    "src": "/uploads/Burna Boy - Last Last [eWD4715QJ0I].mp3"
+  },
+  {
+    "id": 9,
+    "title": "Big Flexa",
+    "artist": "Costa Titch",
+    "genre": "Amapiano",
+    "filename": "Costa Titch - (Lyrics) Big Flexa [m-qmKIpkjVY].mp3",
+    "album": "Big Flexa",
+    "src": "/uploads/Costa Titch - (Lyrics) Big Flexa [m-qmKIpkjVY].mp3"
+  },
+  {
+    "id": 10,
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "genre": "Rock",
+    "filename": "Eagles - Hotel California (Official Audio) [dLl4PZtxia8].mp3",
+    "album": "Hotel California",
+    "src": "/uploads/Eagles - Hotel California (Official Audio) [dLl4PZtxia8].mp3"
+  },
+  {
+    "id": 11,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "filename": "Ed Sheeran - Shape of You [4jh2H5qFb44].mp3",
+    "album": "÷",
+    "src": "/uploads/Ed Sheeran - Shape of You [4jh2H5qFb44].mp3"
+  },
+  {
+    "id": 12,
+    "title": "Peru",
+    "artist": "Fireboy DML",
+    "genre": "Afrobeats",
+    "filename": "Fireboy DML - Peru (Audio) [GP_LpUoNx-I].mp3",
+    "album": "Peru (Single)",
+    "src": "/uploads/Fireboy DML - Peru (Audio) [GP_LpUoNx-I].mp3"
+  },
+  {
+    "id": 13,
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "genre": "Pop",
+    "filename": "Harry Styles - As It Was (Lyrics) [Qfm6nfz1QNQ].mp3",
+    "album": "Harry's House",
+    "src": "/uploads/Harry Styles - As It Was (Lyrics) [Qfm6nfz1QNQ].mp3"
+  },
+  {
+    "id": 14,
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "genre": "Bollywood",
+    "filename": "Kesariya (Lyrics) Full Song - Brahmastra _ Arijit Singh _ Kesariya Tera Ishq Hai Piya [W1S9AbHpWFY].mp3",
+    "album": "Brahmastra",
+    "src": "/uploads/Kesariya (Lyrics) Full Song - Brahmastra _ Arijit Singh _ Kesariya Tera Ishq Hai Piya [W1S9AbHpWFY].mp3"
+  },
+  {
+    "id": 15,
+    "title": "Maan Meri Jaan",
+    "artist": "King",
+    "genre": "Bollywood",
+    "filename": "King - Maan Meri Jaan (Lyrics) [73vZDNKa_Wg].mp3",
+    "album": "Maan Meri Jaan",
+    "src": "/uploads/King - Maan Meri Jaan (Lyrics) [73vZDNKa_Wg].mp3"
+  },
+  {
+    "id": 16,
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "genre": "Pop",
+    "filename": "Miley Cyrus - Flowers (Lyrics) [iawgB2CDCrw].mp3",
+    "album": "Flowers (Single)",
+    "src": "/uploads/Miley Cyrus - Flowers (Lyrics) [iawgB2CDCrw].mp3"
+  },
+  {
+    "id": 17,
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "genre": "Rock",
+    "filename": "Nirvana - Smells Like Teen Spirit (Lyrics) [69Wqhhun5_o].mp3",
+    "album": "Nevermind",
+    "src": "/uploads/Nirvana - Smells Like Teen Spirit (Lyrics) [69Wqhhun5_o].mp3"
+  },
+  {
+    "id": 18,
+    "title": "Paris",
+    "artist": "Q-Mark & TpZee",
+    "genre": "Amapiano",
+    "filename": "Q-Mark & TpZee - Paris (feat. Afriikan Papi) [Official Music Video] [ORCCxt1xlLI].mp3",
+    "album": "Amapiano Vibes",
+    "src": "/uploads/Q-Mark & TpZee - Paris (feat. Afriikan Papi) [Official Music Video] [ORCCxt1xlLI].mp3"
+  },
+  {
+    "id": 19,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "genre": "Rock",
+    "filename": "Queen – Bohemian Rhapsody (Lyrics) [yk3prd8GER4].mp3",
+    "album": "A Night at the Opera",
+    "src": "/uploads/Queen – Bohemian Rhapsody (Lyrics) [yk3prd8GER4].mp3"
+  },
+  {
+    "id": 20,
+    "title": "Calm Down",
+    "artist": "Rema",
+    "genre": "Afrobeats",
+    "filename": "Rema - Calm Down [h1iXtgCOCxo].mp3",
+    "album": "Calm Down (Single)",
+    "src": "/uploads/Rema - Calm Down [h1iXtgCOCxo].mp3"
+  }
+]
