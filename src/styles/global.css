@@ -857,3 +857,90 @@ body::before {
     width: 100%;
   }
 }
+/* ---- Login page styles (paste into src/index.css) ---- */
+.login-page { min-height: calc(100vh - 6rem); display: flex; align-items: center; justify-content: center; padding: 3rem 1rem; }
+.login-hero { max-width: 1200px; width: 100%; }
+
+.logo-bubble {
+  width: 96px;
+  height: 96px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--midnight-500), var(--midnight-700));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 800;
+  font-size: 1.5rem;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.45);
+  transform: translateZ(0);
+}
+
+.login-card {
+  padding: 1.25rem;
+  border-radius: 0.9rem;
+  background: radial-gradient(circle at top left, rgba(94,47,203,0.14), rgba(8,8,20,0.9));
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.6);
+}
+
+.field-label { font-size: 0.85rem; color: rgba(240,248,255,0.8); margin-bottom: 6px; }
+.field-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: rgba(10,10,25,0.8);
+  color: var(--alice);
+  outline: none;
+}
+.field-input:focus { box-shadow: 0 6px 18px rgba(94,47,203,0.12); border-color: rgba(94,47,203,0.4); }
+
+.login-error { margin-top: 6px; color: #ff8a8a; font-size: 0.9rem; }
+
+.login-animation .bars { display: flex; gap: 8px; align-items: flex-end; }
+.bar {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, rgba(255,120,220,0.9), rgba(94,47,203,0.9));
+  animation: barPulse 1.1s infinite ease-in-out;
+  opacity: 0.95;
+}
+.bar.b1 { animation-delay: 0s; height: 22px; }
+.bar.b2 { animation-delay: 0.12s; height: 12px; }
+.bar.b3 { animation-delay: 0.24s; height: 18px; }
+.bar.b4 { animation-delay: 0.36s; height: 10px; }
+.bar.b5 { animation-delay: 0.48s; height: 20px; }
+
+@keyframes barPulse {
+  0% { transform: scaleY(0.6); opacity: 0.6; }
+  50% { transform: scaleY(1.2); opacity: 1; }
+  100% { transform: scaleY(0.7); opacity: 0.7; }
+}
+
+/* small responsive tweak */
+@media (max-width: 920px) {
+  .login-hero { grid-template-columns: 1fr !important; }
+  .login-card { margin-top: 1rem; }
+}
+
+.logout-pill {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: rgba(255, 80, 80, 0.25);
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.25s;
+}
+
+.logout-pill:hover {
+  background: rgba(255, 50, 50, 0.55);
+}

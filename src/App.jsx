@@ -1,22 +1,15 @@
 // src/App.jsx
 import React from "react";
-import Sidebar from "./components/Sidebar.jsx";
-import PlayerBar from "./components/PlayerBar.jsx";
-import AppRoutes from "./Routes.jsx";
+import { AuthProvider } from "./context/AuthContext.jsx";
+import { PlayerProvider } from "./context/PlayerContext.jsx";
+import AppRoutes from "./Routes.jsx"; // Routes.jsx uses <Routes>/<Route> but NOT BrowserRouter
 
 export default function App() {
   return (
-    <div className="app">
-      {/* Left navigation */}
-      <Sidebar />
-
-      {/* Main content area (Library / Playlists, etc.) */}
-      <main className="content">
+    <AuthProvider>
+      <PlayerProvider>
         <AppRoutes />
-      </main>
-
-      {/* Bottom fixed player bar */}
-      <PlayerBar />
-    </div>
+      </PlayerProvider>
+    </AuthProvider>
   );
 }

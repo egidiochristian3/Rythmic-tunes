@@ -1,15 +1,26 @@
 // src/components/Sidebar.jsx
 import React from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink, useNavigate } from "react-router-dom";
+import { useAuth } from "../context/AuthContext.jsx";
 
 export default function Sidebar() {
+  const { logout, user } = useAuth();
+  const nav = useNavigate();
+
+  const handleLogout = () => {
+    logout();          // Clear user + localStorage
+    nav("/login");     // Redirect to login page
+  };
+
   return (
     <aside className="sidebar">
       <div className="sidebar-header">
         <div className="avatar">RT</div>
         <div>
           <div className="brand-title">Rhythmic Tunes</div>
-          <div className="brand-subtitle">Your Melodic Companion</div>
+          <div className="brand-subtitle">
+            {user ? user.name : "Your Melodic Companion"}
+          </div>
         </div>
       </div>
 
@@ -40,6 +51,12 @@ export default function Sidebar() {
         <button className="settings-pill">
           <span className="settings-pill-icon">⚙</span>
           <span>Settings</span>
+        </button>
+
+        {/* 🔥 Logout Button */}
+        <button className="logout-pill" onClick={handleLogout}>
+          <span className="settings-pill-icon">🚪</span>
+          <span>Logout</span>
         </button>
       </div>
     </aside>
